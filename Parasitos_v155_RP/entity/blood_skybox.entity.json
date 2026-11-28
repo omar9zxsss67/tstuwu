@@ -4,7 +4,7 @@
     "description": {
       "identifier": "parasitos:blood_skybox",
       "materials": {
-        "default": "parasitos_skybox"
+        "default": "parasitos_skybox:entity_alphablend"
       },
       "textures": {
         "default": "textures/entity/parasitos/blood_skybox"
