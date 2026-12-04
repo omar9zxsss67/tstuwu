@@ -10,9 +10,9 @@ Este archivo es una guía para saber qué archivos faltan y dónde subirlos. No 
 - Los modelos, entidades cliente y texturas de objetos que ya existían fueron conservados.
 - Todavía no hay archivos de audio `.ogg` personalizados.
 
-## 1. Entidades BP que faltan para los infectados actuales
+## 1. Entidades BP de los infectados actuales — completado
 
-Las reglas de aparición ya están en `Parasitos_v155_BP/spawn_rules/`, pero faltan las definiciones reales de las entidades. Sube estos archivos a `Parasitos_v155_BP/entities/`:
+Las 11 definiciones BP ya fueron añadidas a `Parasitos_v155_BP/entities/` y verificadas:
 
 ```text
 infected_chicken.json
@@ -28,26 +28,14 @@ infected_turtle.json
 infected_wolf.json
 ```
 
-Cada definición debe usar el identificador correspondiente, por ejemplo:
-
-```json
-"identifier": "parasitos:infected_cow"
-```
-
-También debe incluir los eventos que usa el script para la tortuga infectada:
+Todas tienen identificador `parasitos:` correcto, familia parasitaria y loot table existente. `infected_turtle.json` también incluye los eventos de combate acuático que usa `main.js`:
 
 ```text
 parasitos:enable_water_combat
 parasitos:disable_water_combat
 ```
 
-Las entidades infectadas deberían enlazar con sus loot tables cuando corresponda. Por ejemplo:
-
-```json
-"minecraft:loot": {
-  "table": "loot_tables/entities/loot_infected_cow.json"
-}
-```
+No faltan más entidades BP de los infectados actuales. Los próximos archivos de entidades serán los de la expansión del Overworld, indicada más abajo.
 
 ## 2. Objetos BP que faltan
 
