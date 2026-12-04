@@ -119,7 +119,7 @@ Por ahora no se preparó ninguna carpeta de sonidos ni se añadieron archivos `.
 
 Cuando decidas trabajar en el audio, volveremos a crear una estructura para sonidos de criaturas, objetos y Luna Roja, y conectaremos los archivos mediante `sounds.json`.
 
-## 4. Primera expansión del Overworld
+## 5. Primera expansión del Overworld
 
 Para cada uno de estos mobs nuevos:
 
