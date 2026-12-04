@@ -1,4 +1,4 @@
-# Archivos pendientes de Parásitos v1.5.5
+# Archivos pendientes de Parásitos v1.5.6
 
 Este archivo es una guía para saber qué archivos faltan y dónde subirlos. No hace falta crear carpetas nuevas: usa las rutas que aparecen aquí.
 

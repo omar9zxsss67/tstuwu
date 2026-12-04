@@ -1,26 +1,21 @@
 import {
   world,
   system,
-  ItemStack,
-  EquipmentSlot,
-  EntityComponentTypes,
-  ItemComponentTypes,
-  EntityDamageCause,
-  CommandPermissionLevel,
-  CustomCommandStatus,
-  WeatherType
+  ItemStack
 } from "@minecraft/server";
 
-const COMP_EQUIPPABLE = EntityComponentTypes?.Equippable ?? "minecraft:equippable";
-const COMP_HEALTH = EntityComponentTypes?.Health ?? "minecraft:health";
-const COMP_ONFIRE = EntityComponentTypes?.OnFire ?? "minecraft:onfire";
-const COMP_PROJECTILE = EntityComponentTypes?.Projectile ?? "minecraft:projectile";
-const ITEM_DURABILITY = ItemComponentTypes?.Durability ?? "minecraft:durability";
-const SLOT_MAINHAND = EquipmentSlot?.Mainhand ?? "Mainhand";
+// Use stable string identifiers instead of optional enum imports. This keeps the
+// script loadable on Bedrock mobile builds where enum exports can lag the engine.
+const COMP_EQUIPPABLE = "minecraft:equippable";
+const COMP_HEALTH = "minecraft:health";
+const COMP_ONFIRE = "minecraft:onfire";
+const COMP_PROJECTILE = "minecraft:projectile";
+const ITEM_DURABILITY = "minecraft:durability";
+const SLOT_MAINHAND = "Mainhand";
 
-const PERM_ANY = CommandPermissionLevel?.Any ?? 0;
-const CMD_SUCCESS = CustomCommandStatus?.Success ?? 0;
-const WEATHER_CLEAR = WeatherType?.Clear ?? "Clear";
+const PERM_ANY = 0;
+const CMD_SUCCESS = 0;
+const WEATHER_CLEAR = "Clear";
 
 const DYN_BLOOD_ACTIVE = "parasitos:blood_moon_active";
 const DYN_LAST_BLOOD_DAY = "parasitos:last_blood_moon_day";
@@ -1082,7 +1077,7 @@ if (world.afterEvents?.projectileHitEntity) {
         if (!isCreativeOrSpectatorPlayer(victim)) {
           try {
             victim.applyDamage(isTraderSpit ? 4 : 3, {
-              cause: EntityDamageCause?.magic ?? "magic"
+              cause: "magic"
             });
             victim.addEffect("poison", 70, { amplifier: 0, showParticles: true });
             victim.addEffect("slowness", 50, { amplifier: 0, showParticles: false });
@@ -1093,7 +1088,7 @@ if (world.afterEvents?.projectileHitEntity) {
 
       if (HOST_TO_INFECTED.has(victim.typeId) || BURST_HOSTS.has(victim.typeId)) {
         try {
-          victim.applyDamage(3, { cause: EntityDamageCause?.entityAttack ?? "entityAttack" });
+          victim.applyDamage(3, { cause: "entityAttack" });
         } catch {}
         startHostIncubation(victim, source);
       }
@@ -1105,7 +1100,7 @@ if (world.afterEvents?.projectileHitEntity) {
 // 4. HOST INFECTION, LIVING SCYTHE, PURIFIER SERUM & INFECTED FOODS
 // ============================================================================
 
-world.afterEvents.entityHurt.subscribe((event) => {
+world.afterEvents?.entityHurt?.subscribe?.((event) => {
   try {
     const hurt = event.hurtEntity;
     const attacker = event.damageSource?.damagingEntity;
@@ -1149,7 +1144,7 @@ world.afterEvents.entityHurt.subscribe((event) => {
           cauterizedEntityTick.set(hurt.id, system.currentTick);
           if (cause === "entityAttack") {
             try {
-              hurt.applyDamage(8, { cause: EntityDamageCause?.magic ?? "magic" });
+              hurt.applyDamage(8, { cause: "magic" });
               spawnBloodBurst(hurt.dimension, hurt.location, false);
             } catch {}
           }
@@ -1157,7 +1152,7 @@ world.afterEvents.entityHurt.subscribe((event) => {
           cauterizedEntityTick.set(hurt.id, system.currentTick);
           try {
             hurt.setOnFire(8, true);
-            hurt.applyDamage(16, { cause: EntityDamageCause?.fire ?? "fire" });
+            hurt.applyDamage(16, { cause: "fire" });
             hurt.dimension.playSound("random.fizz", hurt.location, { volume: 1.1, pitch: 1.3 });
           } catch {}
         }
@@ -1166,7 +1161,7 @@ world.afterEvents.entityHurt.subscribe((event) => {
   } catch {}
 });
 
-world.afterEvents.entityDie.subscribe((event) => {
+world.afterEvents?.entityDie?.subscribe?.((event) => {
   try {
     const dead = event.deadEntity;
     const killer = event.damageSource?.damagingEntity;
@@ -1388,13 +1383,15 @@ const ScytheWeaponComponent = {
 // 5. STARTUP REGISTRATION: CUSTOM ITEM COMPONENTS & SILENT SLASH COMMANDS
 // ============================================================================
 
-system.beforeEvents.startup.subscribe((initEvent) => {
+system.beforeEvents?.startup?.subscribe?.((initEvent) => {
   const { itemComponentRegistry, customCommandRegistry } = initEvent;
 
   if (itemComponentRegistry) {
-    itemComponentRegistry.registerCustomComponent("parasitos:purifier_item", PurifierItemComponent);
-    itemComponentRegistry.registerCustomComponent("parasitos:scythe_weapon", ScytheWeaponComponent);
-    itemComponentRegistry.registerCustomComponent("parasitos:infected_food", InfectedFoodComponent);
+    try {
+      itemComponentRegistry.registerCustomComponent("parasitos:purifier_item", PurifierItemComponent);
+      itemComponentRegistry.registerCustomComponent("parasitos:scythe_weapon", ScytheWeaponComponent);
+      itemComponentRegistry.registerCustomComponent("parasitos:infected_food", InfectedFoodComponent);
+    } catch {}
   }
 
   if (customCommandRegistry) {
