@@ -113,56 +113,13 @@ Tamaños recomendados según los modelos actuales:
 | `infected_wolf.png` | 64 x 64 |
 | `larva_parasito.png` | 64 x 64 |
 
-## 4. Sonidos personalizados
+## 4. Sonidos personalizados: aplazados
 
-El archivo `Parasitos_v155_RP/sounds.json` ya existe, pero actualmente utiliza sonidos vanilla con variaciones de pitch. Los archivos `.ogg` personalizados deben ir dentro de estas carpetas:
+Por ahora no se preparó ninguna carpeta de sonidos ni se añadieron archivos `.ogg`. Se conserva `Parasitos_v155_RP/sounds.json` porque ya formaba parte del proyecto y actualmente usa sonidos vanilla con variaciones de pitch.
 
-```text
-Parasitos_v155_RP/sounds/parasitos/infected/
-Parasitos_v155_RP/sounds/parasitos/larva/
-Parasitos_v155_RP/sounds/parasitos/abomination/
-Parasitos_v155_RP/sounds/parasitos/items/
-Parasitos_v155_RP/sounds/parasitos/blood_moon/
-```
+Cuando decidas trabajar en el audio, volveremos a crear una estructura para sonidos de criaturas, objetos y Luna Roja, y conectaremos los archivos mediante `sounds.json`.
 
-Nombres recomendados para los sonidos de criaturas:
-
-```text
-infected_<mob>_ambient_01.ogg
-infected_<mob>_ambient_02.ogg
-infected_<mob>_hurt_01.ogg
-infected_<mob>_death_01.ogg
-infected_<mob>_step_01.ogg
-```
-
-Ejemplo:
-
-```text
-sounds/parasitos/infected/infected_cow_ambient_01.ogg
-sounds/parasitos/infected/infected_cow_hurt_01.ogg
-sounds/parasitos/infected/infected_cow_death_01.ogg
-sounds/parasitos/infected/infected_cow_step_01.ogg
-```
-
-Sonidos especiales sugeridos:
-
-```text
-sounds/parasitos/larva/larva_ambient_01.ogg
-sounds/parasitos/larva/larva_hurt_01.ogg
-sounds/parasitos/larva/larva_death_01.ogg
-sounds/parasitos/abomination/abomination_ambient_01.ogg
-sounds/parasitos/abomination/abomination_hurt_01.ogg
-sounds/parasitos/abomination/abomination_death_01.ogg
-sounds/parasitos/items/infection_transform_01.ogg
-sounds/parasitos/items/purifier_use_01.ogg
-sounds/parasitos/items/scythe_hit_01.ogg
-sounds/parasitos/blood_moon/blood_moon_start_01.ogg
-sounds/parasitos/blood_moon/blood_moon_ambient_01.ogg
-```
-
-Preferiblemente usa audio `.ogg` mono para sonidos de criaturas y `.ogg` estéreo solamente para ambientes globales. Después de subirlos, ajustaré `sounds.json` para conectarlos correctamente.
-
-## 5. Primera expansión del Overworld
+## 4. Primera expansión del Overworld
 
 Para cada uno de estos mobs nuevos:
 
