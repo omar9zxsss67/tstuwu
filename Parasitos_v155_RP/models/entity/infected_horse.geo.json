@@ -1,0 +1,331 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.parasitos.infected_horse",
+        "texture_width": 128,
+        "texture_height": 64,
+        "visible_bounds_width": 7.0,
+        "visible_bounds_height": 24,
+        "visible_bounds_offset": [
+          0,
+          9.0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "root",
+          "pivot": [
+            0,
+            18,
+            -7
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                17,
+                -11
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            10,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7.0,
+                9,
+                -4.0
+              ],
+              "size": [
+                14,
+                9,
+                8
+              ],
+              "uv": [
+                16,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg0",
+          "parent": "root",
+          "pivot": [
+            -5,
+            10,
+            2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                0,
+                0.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                24
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg1",
+          "parent": "root",
+          "pivot": [
+            5,
+            10,
+            2
+          ],
+          "mirror": true,
+          "cubes": [
+            {
+              "origin": [
+                3.5,
+                0,
+                0.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                24
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "leg2",
+          "parent": "root",
+          "pivot": [
+            -5,
+            10,
+            -2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                0,
+                -3.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                24
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg3",
+          "parent": "root",
+          "pivot": [
+            5,
+            10,
+            -2
+          ],
+          "mirror": true,
+          "cubes": [
+            {
+              "origin": [
+                3.5,
+                0,
+                -3.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                24
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "tumor_sac",
+          "parent": "body",
+          "pivot": [
+            0,
+            18,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                16,
+                -3
+              ],
+              "size": [
+                6,
+                5,
+                6
+              ],
+              "uv": [
+                48,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tendril_0",
+          "parent": "body",
+          "pivot": [
+            -2,
+            18,
+            1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.5,
+                17,
+                0.5
+              ],
+              "size": [
+                1,
+                8,
+                1
+              ],
+              "uv": [
+                56,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tendril_1",
+          "parent": "body",
+          "pivot": [
+            2,
+            18,
+            1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.5,
+                17,
+                0.5
+              ],
+              "size": [
+                1,
+                8,
+                1
+              ],
+              "uv": [
+                60,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ear0",
+          "parent": "head",
+          "pivot": [
+            -2.6666666666666665,
+            25,
+            -9
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                24,
+                -10
+              ],
+              "size": [
+                2,
+                5,
+                2
+              ],
+              "uv": [
+                32,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ear1",
+          "parent": "head",
+          "pivot": [
+            2.6666666666666665,
+            25,
+            -9
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.5,
+                24,
+                -10
+              ],
+              "size": [
+                2,
+                5,
+                2
+              ],
+              "uv": [
+                32,
+                0
+              ],
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

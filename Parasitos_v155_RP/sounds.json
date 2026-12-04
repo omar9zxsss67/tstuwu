@@ -223,6 +223,176 @@
             "pitch": 0.78
           }
         }
+      },
+      "parasitos:infected_horse": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.horse.idle",
+          "hurt": "mob.horse.hurt",
+          "death": "mob.horse.death",
+          "step": {
+            "sound": "mob.horse.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_donkey": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.horse.idle",
+          "hurt": "mob.horse.hurt",
+          "death": "mob.horse.death",
+          "step": {
+            "sound": "mob.horse.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_mule": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.horse.idle",
+          "hurt": "mob.horse.hurt",
+          "death": "mob.horse.death",
+          "step": {
+            "sound": "mob.horse.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_goat": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.goat.ambient",
+          "hurt": "mob.goat.hurt",
+          "death": "mob.goat.death",
+          "step": {
+            "sound": "mob.goat.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_rabbit": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.rabbit.idle",
+          "hurt": "mob.rabbit.hurt",
+          "death": "mob.rabbit.death",
+          "step": {
+            "sound": "mob.rabbit.jump",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_bee": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.bee.loop",
+          "hurt": "mob.bee.hurt",
+          "death": "mob.bee.death",
+          "step": {
+            "sound": "mob.bee.land",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_polar_bear": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.polarbear.idle",
+          "hurt": "mob.polarbear.hurt",
+          "death": "mob.polarbear.death",
+          "step": {
+            "sound": "mob.polarbear.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_panda": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.panda.idle",
+          "hurt": "mob.panda.hurt",
+          "death": "mob.panda.death",
+          "step": {
+            "sound": "mob.panda.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_cat": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.cat.meow",
+          "hurt": "mob.cat.hurt",
+          "death": "mob.cat.death",
+          "step": {
+            "sound": "mob.cat.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_ocelot": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.cat.meow",
+          "hurt": "mob.cat.hurt",
+          "death": "mob.cat.death",
+          "step": {
+            "sound": "mob.cat.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
       }
     }
   }

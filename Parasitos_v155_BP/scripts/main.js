@@ -51,7 +51,17 @@ const HOST_TO_INFECTED = new Map([
   ["minecraft:vindicator",         "parasitos:infected_human"],
   ["minecraft:spider",             "parasitos:infected_spider"],
   ["minecraft:cave_spider",        "parasitos:infected_spider"],
-  ["minecraft:iron_golem",         "parasitos:flesh_abomination"]
+  ["minecraft:iron_golem",         "parasitos:flesh_abomination"],
+  ["minecraft:horse",              "parasitos:infected_horse"],
+  ["minecraft:donkey",             "parasitos:infected_donkey"],
+  ["minecraft:mule",               "parasitos:infected_mule"],
+  ["minecraft:goat",               "parasitos:infected_goat"],
+  ["minecraft:rabbit",             "parasitos:infected_rabbit"],
+  ["minecraft:bee",                "parasitos:infected_bee"],
+  ["minecraft:polar_bear",         "parasitos:infected_polar_bear"],
+  ["minecraft:panda",              "parasitos:infected_panda"],
+  ["minecraft:cat",                "parasitos:infected_cat"],
+  ["minecraft:ocelot",             "parasitos:infected_ocelot"]
 ]);
 
 const BURST_HOSTS = new Set([
@@ -102,7 +112,17 @@ const INFECTED_MOB_SPAWN_POOL = [
   { id: "parasitos:infected_fox",          weight: 8 },
   { id: "parasitos:infected_chicken",      weight: 8 },
   { id: "parasitos:infected_llama",        weight: 4 },
-  { id: "parasitos:infected_trader_llama", weight: 2 }
+  { id: "parasitos:infected_trader_llama", weight: 2 },
+  { id: "parasitos:infected_horse",          weight: 5 },
+  { id: "parasitos:infected_donkey",         weight: 3 },
+  { id: "parasitos:infected_mule",           weight: 2 },
+  { id: "parasitos:infected_goat",           weight: 5 },
+  { id: "parasitos:infected_rabbit",         weight: 5 },
+  { id: "parasitos:infected_bee",            weight: 4 },
+  { id: "parasitos:infected_polar_bear",     weight: 2 },
+  { id: "parasitos:infected_panda",          weight: 2 },
+  { id: "parasitos:infected_cat",            weight: 5 },
+  { id: "parasitos:infected_ocelot",         weight: 3 }
 ];
 const INFECTED_POOL_TOTAL_WEIGHT = INFECTED_MOB_SPAWN_POOL.reduce((acc, e) => acc + e.weight, 0);
 

@@ -35,7 +35,7 @@ parasitos:enable_water_combat
 parasitos:disable_water_combat
 ```
 
-No faltan más entidades BP de los infectados actuales. Los próximos archivos de entidades serán los de la expansión del Overworld, indicada más abajo.
+No faltan más entidades BP de los infectados actuales; la expansión del Overworld está completada en la sección 5.
 
 ## 2. Objetos BP — completado
 
@@ -78,7 +78,7 @@ Tamaños verificados según los modelos actuales:
 | `infected_wolf.png` | 64 x 64 |
 | `larva_parasito.png` | 64 x 64 |
 
-Observación PBR: `blood_skybox.png` mide 256 x 256, pero `blood_skybox_mers.tga` mide 64 x 64. Conviene reemplazar ese `.tga` por una versión de 256 x 256 para que el mapa PBR tenga la misma resolución.
+La observación PBR anterior quedó resuelta: `blood_skybox.png` y `blood_skybox_mers.tga` ahora miden 256 x 256.
 
 ## 4. Sonidos personalizados: aplazados
 
@@ -86,9 +86,9 @@ Por ahora no se preparó ninguna carpeta de sonidos ni se añadieron archivos `.
 
 Cuando decidas trabajar en el audio, volveremos a crear una estructura para sonidos de criaturas, objetos y Luna Roja, y conectaremos los archivos mediante `sounds.json`.
 
-## 5. Primera expansión del Overworld
+## 5. Primera expansión del Overworld — implementada
 
-Para cada uno de estos mobs nuevos:
+Se añadieron los diez nuevos infectados del Overworld:
 
 ```text
 horse
@@ -103,36 +103,9 @@ cat
 ocelot
 ```
 
-Archivos necesarios para un mob infectado completo:
+Cada uno tiene definición BP, loot table, regla de aparición, entidad cliente RP, modelo, textura PNG, mapa MERS, texture set y huevo de aparición. También se actualizaron `main.js`, `sounds.json`, `item_texture.json` y las traducciones.
 
-```text
-Parasitos_v155_BP/entities/infected_<mob>.json
-Parasitos_v155_BP/loot_tables/entities/loot_infected_<mob>.json
-Parasitos_v155_RP/entity/infected_<mob>.entity.json
-Parasitos_v155_RP/models/entity/infected_<mob>.geo.json
-Parasitos_v155_RP/textures/entity/parasitos/infected_<mob>.png
-```
-
-Ejemplo para el caballo:
-
-```text
-Parasitos_v155_BP/entities/infected_horse.json
-Parasitos_v155_BP/loot_tables/entities/loot_infected_horse.json
-Parasitos_v155_RP/entity/infected_horse.entity.json
-Parasitos_v155_RP/models/entity/infected_horse.geo.json
-Parasitos_v155_RP/textures/entity/parasitos/infected_horse.png
-```
-
-Archivos opcionales para cada mob nuevo:
-
-```text
-Parasitos_v155_BP/spawn_rules/infected_<mob>.json
-Parasitos_v155_RP/textures/items/parasitos/spawn_egg_infected_<mob>.png
-Parasitos_v155_RP/textures/items/parasitos/spawn_egg_infected_<mob>.texture_set.json
-Parasitos_v155_RP/textures/items/parasitos/spawn_egg_infected_<mob>_mers.tga
-```
-
-Los huevos de aparición son opcionales. Las reglas de aparición también son opcionales si el mob solo aparecerá mediante infección, Luna Roja o comandos.
+Los mobs vanilla ahora pueden transformarse en su variante parasitaria mediante la infección. Además, todos los infectados existentes incluyen `cat` y `ocelot` entre sus objetivos, así que ya pueden atacarlos.
 
 ## 6. Archivos que ya existen y no hace falta volver a subir
 

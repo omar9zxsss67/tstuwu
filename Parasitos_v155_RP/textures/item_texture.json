@@ -91,6 +91,36 @@
     },
     "parasitos:infected_scute": {
       "textures": "textures/items/parasitos/infected_scute"
+    },
+    "parasitos_egg_infected_horse": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_horse"
+    },
+    "parasitos_egg_infected_donkey": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_donkey"
+    },
+    "parasitos_egg_infected_mule": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_mule"
+    },
+    "parasitos_egg_infected_goat": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_goat"
+    },
+    "parasitos_egg_infected_rabbit": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_rabbit"
+    },
+    "parasitos_egg_infected_bee": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_bee"
+    },
+    "parasitos_egg_infected_polar_bear": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_polar_bear"
+    },
+    "parasitos_egg_infected_panda": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_panda"
+    },
+    "parasitos_egg_infected_cat": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_cat"
+    },
+    "parasitos_egg_infected_ocelot": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_ocelot"
     }
   }
 }
