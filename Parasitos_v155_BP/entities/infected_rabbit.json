@@ -102,71 +102,81 @@
         "entity_types": [
           {
             "filters": {
-              "any_of": [
+              "all_of": [
                 {
                   "test": "is_family",
                   "subject": "other",
-                  "value": "player"
+                  "operator": "!=",
+                  "value": "parasite"
                 },
                 {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "irongolem"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "snowgolem"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "horse"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "donkey"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "mule"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "goat"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "rabbit"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "bee"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "polar_bear"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "panda"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "cat"
-                },
-                {
-                  "test": "is_family",
-                  "subject": "other",
-                  "value": "ocelot"
+                  "any_of": [
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "player"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "irongolem"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "snowgolem"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "horse"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "donkey"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "mule"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "goat"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "rabbit"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "bee"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "polar_bear"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "panda"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "cat"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "ocelot"
+                    }
+                  ]
                 }
               ]
             },
