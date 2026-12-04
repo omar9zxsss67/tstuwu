@@ -49,34 +49,17 @@ living_scythe.json
 
 Sus identificadores, recetas e iconos coinciden. Los componentes personalizados de `purifier_serum` y `living_scythe` también están registrados en `scripts/main.js`.
 
-## 3. Texturas de entidades actuales
+## 3. Texturas de entidades actuales — completado
 
-Sube las texturas PNG a:
+Las 14 texturas PNG ya fueron añadidas a:
 
 ```text
 Parasitos_v155_RP/textures/entity/parasitos/
 ```
 
-Archivos pendientes:
+También se añadieron sus 14 archivos `texture_set.json` y sus mapas `.tga` MERS. Los PNG coinciden con las dimensiones de sus modelos y todas las referencias de los `texture_set` apuntan a archivos existentes.
 
-```text
-blood_skybox.png
-flesh_abomination.png
-larva_parasito.png
-infected_chicken.png
-infected_cow.png
-infected_fox.png
-infected_human.png
-infected_llama.png
-infected_pig.png
-infected_sheep.png
-infected_spider.png
-infected_trader_llama.png
-infected_turtle.png
-infected_wolf.png
-```
-
-Tamaños recomendados según los modelos actuales:
+Tamaños verificados según los modelos actuales:
 
 | Textura | Tamaño |
 |---|---:|
@@ -94,6 +77,8 @@ Tamaños recomendados según los modelos actuales:
 | `infected_spider.png` | 64 x 64 |
 | `infected_wolf.png` | 64 x 64 |
 | `larva_parasito.png` | 64 x 64 |
+
+Observación PBR: `blood_skybox.png` mide 256 x 256, pero `blood_skybox_mers.tga` mide 64 x 64. Conviene reemplazar ese `.tga` por una versión de 256 x 256 para que el mapa PBR tenga la misma resolución.
 
 ## 4. Sonidos personalizados: aplazados
 
