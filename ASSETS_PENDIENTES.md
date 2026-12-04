@@ -37,9 +37,9 @@ parasitos:disable_water_combat
 
 No faltan más entidades BP de los infectados actuales. Los próximos archivos de entidades serán los de la expansión del Overworld, indicada más abajo.
 
-## 2. Objetos BP que faltan
+## 2. Objetos BP — completado
 
-Las recetas ya existen, pero faltan las definiciones de estos objetos. Sube estos archivos a `Parasitos_v155_BP/items/`:
+Las definiciones de los tres objetos ya fueron añadidas a `Parasitos_v155_BP/items/` y verificadas:
 
 ```text
 parasite_core.json
@@ -47,13 +47,7 @@ purifier_serum.json
 living_scythe.json
 ```
 
-Sus identificadores deben ser:
-
-```text
-parasitos:parasite_core
-parasitos:purifier_serum
-parasitos:living_scythe
-```
+Sus identificadores, recetas e iconos coinciden. Los componentes personalizados de `purifier_serum` y `living_scythe` también están registrados en `scripts/main.js`.
 
 ## 3. Texturas de entidades actuales
 
