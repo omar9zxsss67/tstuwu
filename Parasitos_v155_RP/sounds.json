@@ -393,6 +393,176 @@
             "pitch": 0.82
           }
         }
+      },
+      "parasitos:infected_armadillo": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.armadillo.idle",
+          "hurt": "mob.armadillo.hurt",
+          "death": "mob.armadillo.death",
+          "step": {
+            "sound": "mob.armadillo.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_camel": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.camel.idle",
+          "hurt": "mob.camel.hurt",
+          "death": "mob.camel.death",
+          "step": {
+            "sound": "mob.camel.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_parrot": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.parrot.ambient",
+          "hurt": "mob.parrot.hurt",
+          "death": "mob.parrot.death",
+          "step": {
+            "sound": "mob.parrot.flap",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_frog": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.frog.ambient",
+          "hurt": "mob.frog.hurt",
+          "death": "mob.frog.death",
+          "step": {
+            "sound": "mob.frog.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_tadpole": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.tadpole.flop",
+          "hurt": "mob.tadpole.hurt",
+          "death": "mob.tadpole.death",
+          "step": {
+            "sound": "mob.tadpole.flop",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_sniffer": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.sniffer.idle",
+          "hurt": "mob.sniffer.hurt",
+          "death": "mob.sniffer.death",
+          "step": {
+            "sound": "mob.sniffer.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_allay": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.allay.idle",
+          "hurt": "mob.allay.hurt",
+          "death": "mob.allay.death",
+          "step": {
+            "sound": "mob.allay.item_thrown",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_bat": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.bat.idle",
+          "hurt": "mob.bat.hurt",
+          "death": "mob.bat.death",
+          "step": {
+            "sound": "mob.bat.takeoff",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_snow_golem": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.snowgolem.say",
+          "hurt": "mob.snowgolem.hurt",
+          "death": "mob.snowgolem.death",
+          "step": {
+            "sound": "mob.snowgolem.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_skeleton_horse": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.75
+        ],
+        "events": {
+          "ambient": "mob.skeletonhorse.idle",
+          "hurt": "mob.skeletonhorse.hurt",
+          "death": "mob.skeletonhorse.death",
+          "step": {
+            "sound": "mob.skeletonhorse.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
       }
     }
   }

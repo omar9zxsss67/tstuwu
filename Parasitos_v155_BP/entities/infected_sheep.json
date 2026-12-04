@@ -174,6 +174,51 @@
                       "test": "is_family",
                       "subject": "other",
                       "value": "ocelot"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "armadillo"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "camel"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "parrot"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "frog"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "tadpole"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "sniffer"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "allay"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "bat"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "skeleton_horse"
                     }
                   ]
                 }

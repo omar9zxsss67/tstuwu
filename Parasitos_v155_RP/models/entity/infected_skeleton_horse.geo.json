@@ -1,0 +1,334 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.parasitos.infected_skeleton_horse",
+        "texture_width": 128,
+        "texture_height": 64,
+        "visible_bounds_width": 7.0,
+        "visible_bounds_height": 29,
+        "visible_bounds_offset": [
+          0,
+          13.0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "root",
+          "pivot": [
+            0,
+            18,
+            -6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                17,
+                -10
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            10,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7.0,
+                9,
+                -4.0
+              ],
+              "size": [
+                14,
+                9,
+                8
+              ],
+              "uv": [
+                20,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg0",
+          "parent": "root",
+          "pivot": [
+            -5.0,
+            10,
+            2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                0,
+                0.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                20
+              ],
+              "mirror": false
+            }
+          ]
+        },
+        {
+          "name": "leg1",
+          "parent": "root",
+          "pivot": [
+            5.0,
+            10,
+            2.0
+          ],
+          "mirror": true,
+          "cubes": [
+            {
+              "origin": [
+                3.5,
+                0,
+                0.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                20
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "leg2",
+          "parent": "root",
+          "pivot": [
+            -5.0,
+            10,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                0,
+                -3.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                20
+              ],
+              "mirror": false
+            }
+          ]
+        },
+        {
+          "name": "leg3",
+          "parent": "root",
+          "pivot": [
+            5.0,
+            10,
+            -2.0
+          ],
+          "mirror": true,
+          "cubes": [
+            {
+              "origin": [
+                3.5,
+                0,
+                -3.5
+              ],
+              "size": [
+                3,
+                10,
+                3
+              ],
+              "uv": [
+                0,
+                20
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "ear0",
+          "parent": "head",
+          "pivot": [
+            -2,
+            25,
+            -6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                24,
+                -7
+              ],
+              "size": [
+                2,
+                4,
+                2
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ear1",
+          "parent": "head",
+          "pivot": [
+            2,
+            25,
+            -6
+          ],
+          "mirror": true,
+          "cubes": [
+            {
+              "origin": [
+                1,
+                24,
+                -7
+              ],
+              "size": [
+                2,
+                4,
+                2
+              ],
+              "uv": [
+                64,
+                0
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "tumor_sac",
+          "parent": "body",
+          "pivot": [
+            0,
+            14,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                11.666666666666666,
+                -3.5
+              ],
+              "size": [
+                7.0,
+                5.833333333333334,
+                7.0
+              ],
+              "uv": [
+                48,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tendril_0",
+          "parent": "body",
+          "pivot": [
+            -2.3333333333333335,
+            14,
+            1.1666666666666667
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.916666666666667,
+                12.833333333333334,
+                0.5833333333333334
+              ],
+              "size": [
+                1.1666666666666667,
+                9.333333333333334,
+                1.1666666666666667
+              ],
+              "uv": [
+                56,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tendril_1",
+          "parent": "body",
+          "pivot": [
+            2.3333333333333335,
+            14,
+            1.1666666666666667
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.75,
+                12.833333333333334,
+                0.5833333333333334
+              ],
+              "size": [
+                1.1666666666666667,
+                9.333333333333334,
+                1.1666666666666667
+              ],
+              "uv": [
+                56,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

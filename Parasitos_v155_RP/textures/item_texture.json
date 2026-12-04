@@ -121,6 +121,36 @@
     },
     "parasitos_egg_infected_ocelot": {
       "textures": "textures/items/parasitos/spawn_egg_infected_ocelot"
+    },
+    "parasitos_egg_infected_armadillo": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_armadillo"
+    },
+    "parasitos_egg_infected_camel": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_camel"
+    },
+    "parasitos_egg_infected_parrot": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_parrot"
+    },
+    "parasitos_egg_infected_frog": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_frog"
+    },
+    "parasitos_egg_infected_tadpole": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_tadpole"
+    },
+    "parasitos_egg_infected_sniffer": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_sniffer"
+    },
+    "parasitos_egg_infected_allay": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_allay"
+    },
+    "parasitos_egg_infected_bat": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_bat"
+    },
+    "parasitos_egg_infected_snow_golem": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_snow_golem"
+    },
+    "parasitos_egg_infected_skeleton_horse": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_skeleton_horse"
     }
   }
 }

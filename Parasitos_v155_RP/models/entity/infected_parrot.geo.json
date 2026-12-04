@@ -1,0 +1,303 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.parasitos.infected_parrot",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 16,
+        "visible_bounds_offset": [
+          0,
+          7,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "root",
+          "pivot": [
+            0,
+            11,
+            -3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                10,
+                -6
+              ],
+              "size": [
+                6,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            7,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                4,
+                -2.5
+              ],
+              "size": [
+                7,
+                8,
+                5
+              ],
+              "uv": [
+                20,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wing0",
+          "parent": "body",
+          "pivot": [
+            -3.5,
+            9,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                5,
+                -1
+              ],
+              "size": [
+                2,
+                7,
+                5
+              ],
+              "uv": [
+                36,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wing1",
+          "parent": "body",
+          "pivot": [
+            3.5,
+            9,
+            0
+          ],
+          "mirror": true,
+          "cubes": [
+            {
+              "origin": [
+                3,
+                5,
+                -1
+              ],
+              "size": [
+                2,
+                7,
+                5
+              ],
+              "uv": [
+                36,
+                0
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "leg0",
+          "parent": "root",
+          "pivot": [
+            -1.5,
+            5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                1,
+                -1
+              ],
+              "size": [
+                2,
+                4,
+                2
+              ],
+              "uv": [
+                0,
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg1",
+          "parent": "root",
+          "pivot": [
+            1.5,
+            5,
+            0
+          ],
+          "mirror": true,
+          "cubes": [
+            {
+              "origin": [
+                0,
+                1,
+                -1
+              ],
+              "size": [
+                2,
+                4,
+                2
+              ],
+              "uv": [
+                0,
+                20
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "beak",
+          "parent": "head",
+          "pivot": [
+            0,
+            11,
+            -6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                10,
+                -8
+              ],
+              "size": [
+                2,
+                2,
+                2
+              ],
+              "uv": [
+                48,
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tumor_sac",
+          "parent": "body",
+          "pivot": [
+            0,
+            11,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.4000000000000004,
+                9.4,
+                -2.4000000000000004
+              ],
+              "size": [
+                4.800000000000001,
+                4.0,
+                4.800000000000001
+              ],
+              "uv": [
+                48,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tendril_0",
+          "parent": "body",
+          "pivot": [
+            -1.6,
+            11,
+            0.8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.0,
+                10.2,
+                0.4
+              ],
+              "size": [
+                0.8,
+                6.4,
+                0.8
+              ],
+              "uv": [
+                56,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tendril_1",
+          "parent": "body",
+          "pivot": [
+            1.6,
+            11,
+            0.8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.2000000000000002,
+                10.2,
+                0.4
+              ],
+              "size": [
+                0.8,
+                6.4,
+                0.8
+              ],
+              "uv": [
+                56,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

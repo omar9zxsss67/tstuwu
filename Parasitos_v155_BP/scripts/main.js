@@ -61,7 +61,17 @@ const HOST_TO_INFECTED = new Map([
   ["minecraft:polar_bear",         "parasitos:infected_polar_bear"],
   ["minecraft:panda",              "parasitos:infected_panda"],
   ["minecraft:cat",                "parasitos:infected_cat"],
-  ["minecraft:ocelot",             "parasitos:infected_ocelot"]
+  ["minecraft:ocelot",             "parasitos:infected_ocelot"],
+  ["minecraft:armadillo",             "parasitos:infected_armadillo"],
+  ["minecraft:camel",                 "parasitos:infected_camel"],
+  ["minecraft:parrot",                "parasitos:infected_parrot"],
+  ["minecraft:frog",                  "parasitos:infected_frog"],
+  ["minecraft:tadpole",               "parasitos:infected_tadpole"],
+  ["minecraft:sniffer",               "parasitos:infected_sniffer"],
+  ["minecraft:allay",                 "parasitos:infected_allay"],
+  ["minecraft:bat",                   "parasitos:infected_bat"],
+  ["minecraft:snow_golem",            "parasitos:infected_snow_golem"],
+  ["minecraft:skeleton_horse",        "parasitos:infected_skeleton_horse"]
 ]);
 
 const BURST_HOSTS = new Set([
@@ -122,7 +132,17 @@ const INFECTED_MOB_SPAWN_POOL = [
   { id: "parasitos:infected_polar_bear",     weight: 2 },
   { id: "parasitos:infected_panda",          weight: 2 },
   { id: "parasitos:infected_cat",            weight: 5 },
-  { id: "parasitos:infected_ocelot",         weight: 3 }
+  { id: "parasitos:infected_ocelot",         weight: 3 },
+  { id: "parasitos:infected_armadillo",     weight: 3 },
+  { id: "parasitos:infected_camel",         weight: 2 },
+  { id: "parasitos:infected_parrot",        weight: 3 },
+  { id: "parasitos:infected_frog",          weight: 3 },
+  { id: "parasitos:infected_tadpole",       weight: 2 },
+  { id: "parasitos:infected_sniffer",       weight: 1 },
+  { id: "parasitos:infected_allay",         weight: 1 },
+  { id: "parasitos:infected_bat",           weight: 2 },
+  { id: "parasitos:infected_snow_golem",    weight: 1 },
+  { id: "parasitos:infected_skeleton_horse", weight: 1 }
 ];
 const INFECTED_POOL_TOTAL_WEIGHT = INFECTED_MOB_SPAWN_POOL.reduce((acc, e) => acc + e.weight, 0);
 

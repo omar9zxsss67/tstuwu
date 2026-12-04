@@ -51,13 +51,13 @@ Sus identificadores, recetas e iconos coinciden. Los componentes personalizados 
 
 ## 3. Texturas de entidades actuales — completado
 
-Las 14 texturas PNG ya fueron añadidas a:
+Las 34 texturas PNG de las entidades ya fueron añadidas a:
 
 ```text
 Parasitos_v155_RP/textures/entity/parasitos/
 ```
 
-También se añadieron sus 14 archivos `texture_set.json` y sus mapas `.tga` MERS. Los PNG coinciden con las dimensiones de sus modelos y todas las referencias de los `texture_set` apuntan a archivos existentes.
+También se añadieron sus 34 archivos `texture_set.json` y sus mapas `.tga` MERS. Los PNG coinciden con las dimensiones de sus modelos y todas las referencias de los `texture_set` apuntan a archivos existentes.
 
 Tamaños verificados según los modelos actuales:
 
@@ -76,6 +76,26 @@ Tamaños verificados según los modelos actuales:
 | `infected_human.png` | 64 x 64 |
 | `infected_spider.png` | 64 x 64 |
 | `infected_wolf.png` | 64 x 64 |
+| `infected_horse.png` | 128 x 64 |
+| `infected_donkey.png` | 128 x 64 |
+| `infected_mule.png` | 128 x 64 |
+| `infected_goat.png` | 128 x 64 |
+| `infected_rabbit.png` | 64 x 64 |
+| `infected_bee.png` | 64 x 64 |
+| `infected_polar_bear.png` | 128 x 64 |
+| `infected_panda.png` | 128 x 64 |
+| `infected_cat.png` | 64 x 64 |
+| `infected_ocelot.png` | 64 x 64 |
+| `infected_armadillo.png` | 64 x 64 |
+| `infected_camel.png` | 128 x 64 |
+| `infected_parrot.png` | 64 x 64 |
+| `infected_frog.png` | 64 x 64 |
+| `infected_tadpole.png` | 64 x 64 |
+| `infected_sniffer.png` | 128 x 64 |
+| `infected_allay.png` | 64 x 64 |
+| `infected_bat.png` | 64 x 64 |
+| `infected_snow_golem.png` | 64 x 64 |
+| `infected_skeleton_horse.png` | 128 x 64 |
 | `larva_parasito.png` | 64 x 64 |
 
 La observación PBR anterior quedó resuelta: `blood_skybox.png` y `blood_skybox_mers.tga` ahora miden 256 x 256.
@@ -106,6 +126,23 @@ ocelot
 Cada uno tiene definición BP, loot table, regla de aparición, entidad cliente RP, modelo, textura PNG, mapa MERS, texture set y huevo de aparición. También se actualizaron `main.js`, `sounds.json`, `item_texture.json` y las traducciones.
 
 Los mobs vanilla ahora pueden transformarse en su variante parasitaria mediante la infección. Además, todos los infectados existentes incluyen `cat` y `ocelot` entre sus objetivos, así que ya pueden atacarlos.
+
+Después se añadió un segundo lote centrado exclusivamente en mobs pacíficos, neutrales o constructivos del Overworld:
+
+```text
+armadillo
+camel
+parrot
+frog
+tadpole
+sniffer
+allay
+bat
+snow_golem
+skeleton_horse
+```
+
+No se añadieron variantes de Creeper, esqueletos, brujas ni otros mobs hostiles en este lote. Cada uno de los diez nuevos mobs pacíficos tiene la misma cobertura BP/RP, loot, spawn rule, geometría, textura, MERS, huevo generador, sonido vanilla y traducciones.
 
 ## 6. Archivos que ya existen y no hace falta volver a subir
 
